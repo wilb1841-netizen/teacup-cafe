@@ -10,22 +10,9 @@
 		CC5BBE3C2ECE8260007E66AB /* teacup-cafe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "teacup-cafe.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		CC5BBE4C2ECE8262007E66AB /* Exceptions for "teacup-cafe" folder in "teacup-cafe" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = CC5BBE3B2ECE8260007E66AB /* teacup-cafe */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		CC5BBE3E2ECE8260007E66AB /* teacup-cafe */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				CC5BBE4C2ECE8262007E66AB /* Exceptions for "teacup-cafe" folder in "teacup-cafe" target */,
-			);
 			path = "teacup-cafe";
 			sourceTree = "<group>";
 		};
